@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capital OS Updates — Release History</title>
+<meta name="description" content="Official Capital OS release history and Windows app updates. View published versions and release information.">
+<link rel="canonical" href="https://mycapitalos.com/updates/">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="../assets/capital-os-symbol.png">
+<link rel="stylesheet" href="../styles.css?v=20261201updates">
+<script src="../updates.js?v=20261201" defer></script>
+<style>
+.updates-shell {max-width:860px; margin:0 auto; padding:clamp(48px,7vw,90px) 24px 100px}
+.updates-shell h1 {font-size:clamp(2.5rem,5vw,4rem);letter-spacing:-.055em;margin:10px 0 18px}
+.updates-shell .intro {max-width:650px;color:var(--muted-strong);line-height:1.7}
+.updates-list {margin-top:36px;display:grid;gap:12px}
+.release-row {padding:22px 26px;border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--surface-soft)}
+.release-meta {color:var(--muted-strong);font-size:.88rem;margin:0 0 8px}
+.release-title {font-size:1.16rem;font-weight:650;color:var(--text);text-decoration:none}
+.release-title:hover {color:var(--accent)}
+.release-row p:last-child:not(.release-meta) {line-height:1.6;color:var(--muted-strong);margin:8px 0 0}
+.updates-languages {display:flex;gap:8px}
+.updates-languages button {background:transparent;color:var(--text);border:1px solid var(--line);border-radius:9px;cursor:pointer;padding:7px 11px}
+</style></head><body>
+<header class="site-header"><a class="brand" href="../"><img src="../assets/capital-os-symbol.png" width="36" height="36" alt=""><span>Capital OS</span></a>
+<nav aria-label="Site navigation"><a href="../" data-updates-en="Home" data-updates-ru="Главная">Home</a><a href="../blog/" data-updates-en="Blog" data-updates-ru="Блог">Blog</a><a href="../#install" data-updates-en="Download" data-updates-ru="Скачать">Download</a></nav>
+<div class="updates-languages"><button type="button" data-language="en">EN</button><button type="button" data-language="ru">RU</button></div>
+</header>
+<main class="updates-shell"><p class="eyebrow" data-updates-en="PRODUCT NEWS" data-updates-ru="НОВОСТИ ПРОДУКТА">PRODUCT NEWS</p>
+<h1 data-updates-en="Capital OS updates" data-updates-ru="Обновления Capital OS">Capital OS updates</h1>
+<p class="intro" data-updates-en="Published Windows releases, directly from the official Capital OS release channel. Select a version to open its release page." data-updates-ru="Опубликованные версии Capital OS для Windows из официального канала выпусков. Нажмите на версию, чтобы открыть страницу релиза.">Published Windows releases, directly from the official Capital OS release channel. Select a version to open its release page.</p>
+<div class="updates-list" id="updates-archive-list" aria-live="polite">Loading releases…</div>
+</main><footer class="site-footer"><a href="../">Capital OS</a><p>Local-first personal finance for Windows.</p></footer>
+<script>
+document.querySelectorAll("[data-language]").forEach(b => b.addEventListener("click",() => {localStorage.setItem("capital-os-website-language",b.dataset.language); window.dispatchEvent(new Event("storage"));}));
+</script>
+</body></html>

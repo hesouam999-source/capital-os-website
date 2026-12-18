@@ -38,6 +38,8 @@ a { color: inherit; }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 720; letter-spacing: -0.03em; }
 .brand img { border-radius: 9px; }
 nav { display: flex; gap: var(--space-3); }
+.site-header nav { flex-wrap: wrap; align-items: center; row-gap: 8px; }
+.site-header .brand { flex-shrink: 0; }
 nav a, .bug-link { color: var(--muted-strong); font-size: 0.9rem; text-decoration: none; }
 nav a:hover, .bug-link:hover { color: var(--accent-strong); }
 .nav-support { border: 1px solid rgb(139 211 178 / 0.38); border-radius: 999px; color: var(--accent-strong); padding: 4px 10px; }

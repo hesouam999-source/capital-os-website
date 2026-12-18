@@ -1,0 +1,27 @@
+.history { width: min(100% - 40px, 980px); margin: 0 auto; padding: clamp(42px, 6vw, 84px) 0 80px; }
+.history h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.08; letter-spacing: -.055em; }
+nav [aria-current], .history a:not(.button):hover { color: var(--accent-strong); }
+.history aside { display: flex; align-items: flex-start; gap: 12px; padding: 16px 20px; color: var(--muted-strong); background: #f5c4750c; border: 1px solid #f5c47540; border-radius: var(--radius-md); font-size: .94rem; }
+.history aside svg { flex: none; margin-top: 2px; color: #f5c475; }
+.history aside strong { display: block; color: #ffe0a9; }
+#status:not(:empty) { margin-top: 24px; color: var(--muted-strong); }
+#status button { color: var(--accent); background: none; border: none; cursor: pointer; text-decoration: underline; font: inherit; }
+#releases { display: grid; gap: 14px; margin-top: 28px; }
+.history article { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 20px 36px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); padding: clamp(20px,3vw,32px); }
+.history .latest { background: linear-gradient(115deg,#15332f,#112333); border-color: #8bd3b26b; }
+.history h2 { margin: 0; font-size: 1.45rem; letter-spacing: -.03em; }
+.history h2 a { text-decoration: none; }
+.history .meta { display: flex; gap: 10px 18px; align-items: center; flex-wrap: wrap; }
+.history time, .history small { color: var(--muted); font-size: .88rem; }
+.history .badge { color: var(--accent-strong); background: #8bd3b21c; padding: 5px 11px; border-radius: 20px; font-size: .79rem; font-weight: 700; }
+.history article p { margin: 12px 0 0; color: var(--muted-strong); overflow-wrap: anywhere; white-space: pre-line; line-height: 1.65; }
+.history .installer { display: grid; gap: 8px; text-align: center; }
+.history .button { min-height: 44px; font-size: .95rem; }
+.history .previous { border: 1px solid #8bd3b270; color: var(--accent-strong); }
+.history .previous:hover { background: #8bd3b212; }
+@media (max-width: 660px) {
+  .history article { grid-template-columns: minmax(0,1fr); }
+  .history aside { padding: 14px; }
+  .site-header { flex-wrap: wrap; }
+  .site-header nav { order: 3; width: 100%; }
+}
